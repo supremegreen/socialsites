@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quay • Social Links</title>
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      * {
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        margin: 0;
+        background: radial-gradient(circle at top, #1a1a1a, #000);
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 380px;
+        padding: 20px;
+        text-align: center;
+        animation: fadeIn 0.8s ease forwards;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .profile-img {
+        width: 160px;
+        height: 160px;
+        border-radius: 20%;
+        object-fit: cover;
+        margin: 0 auto 28px;
+        border: 3px solid #ffffff30;
+        box-shadow: 0 0 30px #ffffff20;
+        animation: float 4s ease-in-out infinite;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-6px);
+        }
+      }
+
+      .links {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .link {
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        padding: 16px;
+        border-radius: 14px;
+        text-decoration: none;
+        color: white;
+        font-size: 16px;
+        background: #1c1c1c;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .link::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          120deg,
+          transparent,
+          rgba(255, 255, 255, 0.35),
+          transparent
+        );
+        transition: left 0.5s ease;
+      }
+
+      .link:hover::before {
+        left: 100%;
+      }
+
+      .link:hover {
+        transform: translateY(-4px) scale(1.03);
+      }
+
+      .link:active {
+        transform: scale(0.97);
+      }
+
+      .link i {
+        font-size: 22px;
+      }
+
+      /* Platform Glow Colors */
+      .tiktok:hover {
+        box-shadow: 0 0 18px #25f4ee;
+      }
+
+      .facebook:hover {
+        box-shadow: 0 0 18px #1877f2;
+      }
+
+      .instagram:hover {
+        box-shadow: 0 0 18px #dd2a7b;
+      }
+
+      .youtube:hover {
+        box-shadow: 0 0 18px #ff0000;
+      }
+
+      .twitch:hover {
+        box-shadow: 0 0 18px #9146ff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Profile Image -->
+      <img src="./images/IMG_7595.PNG" alt="Profile Image" class="profile-img" />
+
+      <!-- Social Links -->
+      <div class="links">
+        <a
+          class="link tiktok"
+          href="https://www.tiktok.com/@100kquay?_r=1&_t=ZP-941v087Tfh8"
+          target="_blank"
+        >
+          <i class="fab fa-tiktok"></i> TikTok
+        </a>
+
+        <a
+          class="link facebook"
+          href="https://www.facebook.com/MrCheckzUp/"
+          target="_blank"
+        >
+          <i class="fab fa-facebook-f"></i> Facebook
+        </a>
+
+        <a
+          class="link instagram"
+          href="https://www.instagram.com/queswrld?igsh=YnJ4ZHJwMWJwd2s1&utm_source=qr"
+          target="_blank"
+        >
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+
+        <a
+          class="link youtube"
+          href="https://youtube.com/@100kquay?si=H4eHISx_Ium_GiKB"
+          target="_blank"
+        >
+          <i class="fab fa-youtube"></i> YouTube
+        </a>
+
+        <a
+          class="link twitch"
+          href="https://www.twitch.tv/100kquay"
+          target="_blank"
+        >
+          <i class="fab fa-twitch"></i> Twitch
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
